@@ -1,3 +1,1 @@
-Welcome to the CelLua-Machine wiki!
-## Sections
-[[Cells]]
+this is not a very useful place
